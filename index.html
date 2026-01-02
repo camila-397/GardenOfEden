@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/4380b6d3aa.js" crossorigin="anonymous"></script>
+    <title>Garden of Eden</title>
+    <link rel="icon" href="./assets/ico/garden_of_eden.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <img src="./assets/logo/Logo_Garden_of_Eden.png" alt="Garden of Eden Logo">
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#home" class="select">Home</a></li>
+                <li><a href="#about_us">About Us</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+
+        <div class="icons">
+
+
+            <div class="icon_cart">
+                <i class="fa-solid fa-cart-shopping" id="cart"></i>
+                <span id="contador-carrito">0</span>
+            </div>
+
+            <i class="fa-solid fa-bars" id="bars"></i>
+        </div>
+
+    </header>
+
+    <!-- CAR -->
+    <div class="carrito">
+        <ul id="listaCarrito" class="list-group">
+
+        </ul>
+        <p class="pagar"><strong>Total: $<span id="total-pagar">0</span></strong></p>
+        <div class="botones">
+            <button id="finalizarCompra" class="btn_complete">Finish via WhatsApp</button>
+            <button id="eliminarCompra" class="btn_remove">Clear Cart</button>
+        </div>
+    </div>
+
+    <!-- HOME -->
+    <section class="home" id="home">
+
+        <div class="container_home">
+
+            <div class="txt_home">
+                <h1>Explore the Green Paradise in Garden of Eden</h1>
+                <p>
+                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Veniam adipisci consectetur 
+                    animi dolorem nam id quibusdam sapiente fuga commodi iure, praesentium, fugiat corporis.
+                </p>
+
+                <a href="#contact"><i class="fa-regular fa-message"></i> Write Us</a>
+            </div>
+
+            <div class="img_home">
+                <div class="img__">
+                    <img src="./assets/home/plant_home.jpg" alt="">
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <div class="featured_products">
+        <h2>Featured Products</h2>
+        <div class="container_featured">
+            <div class="card_featured">
+                <div class="img_featured">
+                    <img src="./assets/productos/Pilea_peperomioides.png" alt="">
+                </div>
+                
+                <div class="desc_featured">
+                    <h4 class="card-title">Pilea</h4>
+                    <p>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    </p>
+                    <span class="card-price">$59.99</span>
+                    <button class="cart-button agregarCarrito" id="add">Add to Cart</button>
+                </div>
+
+            </div>
+            <div class="card_featured">
+                <div class="img_featured">
+                    <img src="./assets/productos/anthurio.png" alt="">
+                </div>
+                
+                <div class="desc_featured">
+                    <h4 class="card-title">Anthurio</h4>
+                    <p>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    </p>
+                    <span class="card-price">$59.99</span>
+                    <button class="cart-button agregarCarrito" id="add">Add to Cart</button>
+                </div>
+
+            </div>
+            <div class="card_featured">
+                <div class="img_featured">
+                    <img src="./assets/productos/Begonia.png" alt="">
+                </div>
+                
+                <div class="desc_featured">
+                    <h4 class="card-title">Begonia</h4>
+                    <p>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    </p>
+                    <span class="card-price">$60.99</span>
+                    <button class="cart-button agregarCarrito" id="add">Add to Cart</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT US -->
+    <div class="about_us" id="about_us">
+        <h2>About Us</h2>
+
+        <div class="container_about_us">
+
+            <div class="txt_about_us">
+                <h1>Growing Dreams in the Garden of Eden</h1>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum necessitatibus eveniet 
+                    perspiciatis tempora eius autem, quibusdam nisi nesciunt veritatis non laboriosam voluptatibus 
+                    velit inventore quaerat, qui ratione cumque dicta dolore?
+                </p>
+                <p>
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aliquid dignissimos sed maxime possimus 
+                    laboriosam libero sunt maiores quae, excepturi, quaerat ut nihil debitis earum impedit tenetur, et 
+                    labore modi dolores.
+                </p>
+
+                <h3>What sets us apart</h3>
+                <div class="apart">
+                    <div class="quality">
+                        <span>Commitment to quality</span>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati, ducimus!
+                        </p>
+                    </div>
+                    <div class="sustainability">
+                        <span>Sustainability</span>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati, ducimus!
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="img_about_us">
+                <img src="./assets/about_us/plant_about_us.jpg" alt="">
+            </div>
+
+        </div>
+    </div>
+
+    <!-- PRODUCTS -->
+    <div class="products" id="products">
+        <h2>Products</h2>
+
+        <p class="welcome">
+            Welcome to our product section, where you will discover an exquisite selection of plants and flowers.
+        </p>
+
+        <div class="container_products">
+
+            <div class="card_products" data-name="Chrysanthemum">
+                <div class="img_products">
+                    <img src="./assets/productos/Chrysanthemum.png" alt="">
+                </div>
+                
+                <div class="desc_products">
+                    <h4 class="card-title">Chrysanthemum</h4>
+                    <p>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    </p>
+                    <span class="card-price">$60.99</span>
+                    <button class="cart-button agregarCarrito" id="add">Add to Cart</button>
+                </div>
+
+            </div>
+
+            <div class="card_products" data-name="Dahlia">
+                <div class="img_products">
+                    <img src="./assets/productos/Dahlia.png" alt="">
+                </div>
+                
+                <div class="desc_products">
+                    <h4 class="card-title">Dahlia</h4>
+                    <p>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    </p>
+                    <span class="card-price">$60.99</span>
+                    <button class="cart-button agregarCarrito" id="add">Add to Cart</button>
+                </div>
+            </div>
+
+
+            <div class="card_products" data-name="Adiantum raddianum">
+                <div class="img_products">
+                    <img src="./assets/productos/Adiantum_raddianum.png" alt="">
+                </div>
+                
+                <div class="desc_products">
+                    <h4 class="card-title">Adiantum</h4>
+                    <p>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    </p>
+                    <span class="card-price">$60.99</span>
+                    <button class="cart-button agregarCarrito" id="add">Add to Cart</button>
+                </div>
+
+            </div>
+
+            <div class="card_products" data-name="Azalea">
+                <div class="img_products">
+                    <img src="./assets/productos/Azalea.png" alt="">
+                </div>
+                
+                <div class="desc_products">
+                    <h4 class="card-title">Azalea</h4>
+                    <p>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    </p>
+                    <span class="card-price">$59.99</span>
+                    <button class="cart-button agregarCarrito" id="add">Add to Cart</button>
+                </div>
+
+            </div>
+
+            <div class="card_products" data-name="Pilea peperomioides">
+                <div class="img_products">
+                    <img src="./assets/productos/Pilea_peperomioides.png" alt="">
+                </div>
+                
+                <div class="desc_products">
+                    <h4 class="card-title">Pilea</h4>
+                    <p>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    </p>
+                    <span class="card-price">$59.99</span>
+                    <button class="cart-button agregarCarrito" id="add">Add to Cart</button>
+                </div>
+
+            </div>
+
+            <div class="card_products" data-name="Calendula">
+                <div class="img_products">
+                    <img src="./assets/productos/Calendula.png" alt="">
+                </div>
+                
+                <div class="desc_products">
+                    <h4 class="card-title">Calendula</h4>
+                    <p>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    </p>
+                    <span class="card-price">$60.99</span>
+                    <button class="cart-button agregarCarrito" id="add">Add to Cart</button>
+                </div>
+
+            </div>
+
+            <div class="card_products" data-name="Anthurio">
+                <div class="img_products">
+                    <img src="./assets/productos/anthurio.png" alt="">
+                </div>
+                
+                <div class="desc_products">
+                    <h4 class="card-title">Anthurio</h4>
+                    <p>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    </p>
+                    <span class="card-price">$59.99</span>
+                    <button class="cart-button agregarCarrito" id="add">Add to Cart</button>
+                </div>
+
+            </div>
+
+            <div class="card_products" data-name="Calathea">
+                <div class="img_products">
+                    <img src="./assets/productos/Calathea.png" alt="">
+                </div>
+                
+                <div class="desc_products">
+                    <h4 class="card-title">Calathea</h4>
+                    <p>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    </p>
+                    <span class="card-price">$60.99</span>
+                    <button class="cart-button agregarCarrito" id="add">Add to Cart</button>
+                </div>
+
+            </div>
+
+            <div class="card_products" data-name="Begonia">
+                <div class="img_products">
+                    <img src="./assets/productos/Begonia.png" alt="">
+                </div>
+                
+                <div class="desc_products">
+                    <h4 class="card-title">Begonia</h4>
+                    <p>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    </p>
+                    <span class="card-price">$60.99</span>
+                    <button class="cart-button agregarCarrito" id="add">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card_products" data-name="Campanula">
+                <div class="img_products">
+                    <img src="./assets/productos/Campanula.png" alt="">
+                </div>
+                
+                <div class="desc_products">
+                    <h4 class="card-title">Campánula</h4>
+                    <p>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    </p>
+                    <span class="card-price">$60.99</span>
+                    <button class="cart-button agregarCarrito" id="add">Add to Cart</button>
+                </div>
+
+            </div>
+
+            <div class="card_products" data-name="pink kisses">
+                <div class="img_products">
+                    <img src="./assets/productos/PINK_KISSES.png" alt="">
+                </div>
+                
+                <div class="desc_products">
+                    <h4 class="card-title">Pink kisses</h4>
+                    <p>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    </p>
+                    <span class="card-price">$60.99</span>
+                    <button class="cart-button agregarCarrito" id="add">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card_products" data-name="gerbera">
+                <div class="img_products">
+                    <img src="./assets/productos/gerbera.png" alt="">
+                </div>
+                
+                <div class="desc_products">
+                    <h4 class="card-title">Gerbera</h4>
+                    <p>
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    </p>
+                    <span class="card-price">$60.99</span>
+                    <button class="cart-button agregarCarrito" id="add">Add to Cart</button>
+                </div>
+            </div>
+
+        </div>
+
+        <div id="pagination">
+            <button id="prev"><i class="fa-solid fa-arrow-left"></i></i></button>
+            <button id="next"><i class="fa-solid fa-arrow-right"></i></button>
+        </div> 
+
+    </div>
+
+    <!-- CONTACT -->
+    <div class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <h1>We would love to hear from you and help you with anything you need!</h1>
+
+        <div class="container_contact">
+
+            <div class="text_contact">
+                <div class="address">
+                    <h4>Address:</h4>
+                    <span>123 Main Street, Apt 4B. Anytown, CA 12345-6789</span>
+                </div>
+                <div class="hour">
+                    <h4>Hours of Operation:</h4>
+                    <span>from Monday to Friday: 8:30 a.m - 4:30 p.m</span><br>
+                    <span>Saturdays: 9:00 a.m - 2:00 p.m </span>
+                </div>
+                <div class="phone">
+                    <h4>Phone</h4>
+                    <span>(555) 123-4567</span>
+                </div>
+                <div class="e-mail">
+                    <h4>E-mail:</h4>
+                    <span>gardenofeden@gmail.com</span>
+                </div>
+                <div class="nets">
+                    <div>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <i class="fa-brands fa-twitter"></i>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="form_contact">
+
+                <form action="" id="contactForm">
+                    <div>
+                        <input type="text" name="full_name" placeholder="Full Name*"> 
+                        <span class="error-message" id="full-name-error">*Complete this field*</span>
+                    </div>
+                    <div>
+                        <input type="text" name="e-mail" placeholder="E-mail*">
+                        <span class="error-message" id="email-error">*Complete this field*</span>
+                    </div>
+                    <div>
+                        <textarea name="txt" placeholder="Write your message*"></textarea>
+                        <span class="error-message" id="message-error">*Complete this field*</span>
+                    </div>
+                    <input type="submit" class="send" value="SEND">
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+    
+    <!-- message -->
+    <div class="message">
+        <div class="msg">
+            <p>Thank you for contacting us</p>
+            <button id="accept">Accept</button>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container_footer">
+
+            <div class="img_logo">
+                <img src="./assets/logo/Logo_Garden_of_Eden.png" alt="">
+            </div>
+
+            <div class="text_contact">
+                <div class="address">
+                    <h4>Address:</h4>
+                    <span>123 Main Street, Apt 4B. Anytown, CA 12345-6789</span>
+                </div>
+                <div class="hour">
+                    <h4>Hours of Operation:</h4>
+                    <span>from Monday to Friday: 8:30 a.m - 4:30 p.m</span><br>
+                    <span>Saturdays: 9:00 a.m - 2:00 p.m </span>
+                </div>
+                <div class="phone">
+                    <h4>Phone</h4>
+                    <span>(555) 123-4567</span>
+                </div>
+                <div class="e-mail">
+                    <h4>E-mail:</h4>
+                    <span>gardenofeden@gmail.com</span>
+                </div>
+                <div class="nets">
+                    <h4>Social networks:</h4>
+                    <div>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <i class="fa-brands fa-twitter"></i>
+                    </div>
+                </div>
+
+            </div>
+
+            <ul>
+                <li><a href="#home" class="select">Home</a></li>
+                <li><a href="#about_us">About Us</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+
+        </div>
+
+        <p>©2022 Por Laura Camila Urbano Suarez</p>
+
+    </footer>
+
+
+    <script src="./js/header.js"></script>
+    <script src="./js/carrito.js"></script>
+    <script src="./js/pagination.js"></script>
+    <script src="./js/form-validation.js"></script>
+</body>
+</html>
